@@ -1,0 +1,2 @@
+## Configuration Overview
+Player data, including session time, total time, and join count, is stored within a specific server file, called the `data.yml` file. This file is inside of the plugins folder, inside of the folder titled 'playtimeplugin'.
