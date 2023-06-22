@@ -1,6 +1,5 @@
-## Commands
+## /playtime Command
 The Playtime | MC-Session Tracker has plenty of different customizable options, if you know how to get to them!
-> Updated as of **PlaytimeV0.9.2**.
 
 A majority of the commands will be done with the /playtime command (or /pts). 
 
